@@ -1,0 +1,30 @@
+{
+  "esaUpdatedAt": "2026-12-06T17:01:27.820Z",
+  "giosDetailsUpdatedAt": "2026-06-08T14:38:06.296Z",
+  "giosStationsUpdatedAt": "2026-12-06T16:31:42.225Z",
+  "generatedAt": "2026-12-06T17:01:27.823Z",
+  "nextGiosDetailsRefreshAt": "2026-06-08T20:38:06.296Z",
+  "config": {
+    "esaHistoryWindowHours": 24,
+    "esaHistoryShardCount": 64,
+    "giosSensorsTtlHours": 24,
+    "giosMeasurementsTtlMinutes": 55
+  },
+  "stats": {
+    "esaStations": 1617,
+    "giosStations": 189,
+    "esaHistoryShards": 64,
+    "giosDetailsFiles": 289,
+    "sizeBytes": {
+      "dane": 395679,
+      "giosStations": 64338,
+      "esaHistoryShards": 19822397,
+      "giosDetails": 993293
+    }
+  },
+  "giosMeasurementsUpdatedAt": "2026-12-06T16:31:42.224Z",
+  "nextGiosSensorsRefreshAt": "2026-12-07T00:22:42.979Z",
+  "nextGiosMeasurementsRefreshAt": "2026-12-06T17:26:42.224Z",
+  "giosStationSensorsUpdatedAt": "2026-12-06T00:22:42.979Z",
+  "esaStuckSensors": 7
+}
